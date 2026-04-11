@@ -3,3 +3,5 @@
 *.jpeg filter=lfs diff=lfs merge=lfs -text
 *.svg filter=lfs diff=lfs merge=lfs -text
 images/email/*.png -filter -diff -merge
+clp/images/*.png -filter -diff -merge
+clp/images/*.jpg -filter -diff -merge
